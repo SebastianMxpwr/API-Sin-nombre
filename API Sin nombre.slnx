@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="API Sin nombre/API Sin nombre.csproj" />
+  <Project Path="IRepositoryLayer/IRepositoryLayer.csproj" />
+  <Project Path="IServiceLayer/IServiceLayer.csproj" />
+  <Project Path="OperationalManagement/OperationalManagement.csproj" />
+  <Project Path="RepositoryLayer/RepositoryLayer.csproj" />
+  <Project Path="ServiceLayer/ServiceLayer.csproj" />
+</Solution>
